@@ -1,0 +1,11 @@
+# Raw data (large; place locally before running analysis.py, not committed)
+fear_greed_index.csv
+historical_data.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
